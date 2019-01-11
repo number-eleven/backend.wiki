@@ -8,6 +8,7 @@
 | last_name | string |
 | email | string (unique) |
 | password | string |
+| read_receipts_on | boolean |
 
 **Chat**
 
