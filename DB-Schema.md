@@ -14,7 +14,7 @@
 | Name | Datatype |
 | - | - |
 | id | id (primary) |
-| name | string |
+| name | string (nullable) |
 | is_group | boolean |
 
 **Message**
