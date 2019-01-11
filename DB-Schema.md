@@ -34,7 +34,7 @@
 | - | - |
 | message_id | id (primary) (foreign) |
 | user_id | id (primary) (foreign) |
-| reaction_id | id (point) |
+| reaction_id | id (foreign) |
 
 **File Message**
 
@@ -71,3 +71,10 @@
 | - | - |
 | id | id (primary) |
 | name | string |
+
+**Reactions in Chat**
+
+| Name | Datatype |
+| - | - |
+| chat_id | id (primary) (foreign) |
+| reaction_id | id (primary) (foreign) |
