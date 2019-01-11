@@ -54,8 +54,8 @@
 | user_id | id (primary) (foreign) |
 | nickname | string (nullable) |
 | active | boolean |
-| last_read_message_id | id (foreign) (nullable) |
-| last_read_timestamp | datetime (nullable) |
+| last_read_message_id | id (foreign) |
+| last_read_timestamp | datetime |
 | read_receipts_on | boolean |
 
 **Deleted**
