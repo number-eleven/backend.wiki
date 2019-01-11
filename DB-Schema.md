@@ -36,6 +36,20 @@
 | user_id | id (primary) (foreign) |
 | reaction_id | id (foreign) |
 
+**Reaction**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| name | string |
+
+**Reactions in Chat**
+
+| Name | Datatype |
+| - | - |
+| chat_id | id (primary) (foreign) |
+| reaction_id | id (primary) (foreign) |
+
 **File Message**
 
 | Name | Datatype |
@@ -64,17 +78,3 @@
 | - | - |
 | user_id | id (primary) (foreign) |
 | message_id | id (primary) (foreign) |
-
-**Reaction**
-
-| Name | Datatype |
-| - | - |
-| id | id (primary) |
-| name | string |
-
-**Reactions in Chat**
-
-| Name | Datatype |
-| - | - |
-| chat_id | id (primary) (foreign) |
-| reaction_id | id (primary) (foreign) |
