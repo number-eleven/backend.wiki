@@ -3,10 +3,10 @@
 | Name | Datatype |
 | - | - |
 | id | id (primary) |
-| user_name | string |
+| user_name | string (unique) |
 | first_name | string |
 | last_name | string |
-| email | string |
+| email | string (unique) |
 | password | string |
 
 **Chat**
