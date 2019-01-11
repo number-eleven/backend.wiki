@@ -43,7 +43,7 @@
 | id | id (primary) |
 | alias | string |
 
-**Reactions in Chat**
+**Reaction in Chat**
 
 | Name | Datatype |
 | - | - |
@@ -60,7 +60,7 @@
 | timestamp | datetime |
 | file_type | string |
 
-**Belong**
+**User in Chat**
 
 | Name | Datatype |
 | - | - |
