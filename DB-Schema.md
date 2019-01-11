@@ -15,6 +15,7 @@
 | - | - |
 | id | id (primary) |
 | name | string |
+| is_group | boolean |
 
 **Message**
 
