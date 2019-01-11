@@ -55,6 +55,7 @@
 | active | boolean |
 | last_read_message_id | id (foreign) (nullable) |
 | last_read_timestamp | datetime (nullable) |
+| read_receipts_on | boolean |
 
 **Deleted**
 
