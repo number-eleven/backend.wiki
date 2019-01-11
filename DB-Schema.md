@@ -41,7 +41,7 @@
 | Name | Datatype |
 | - | - |
 | id | id (primary) |
-| name | string |
+| alias | string |
 
 **Reactions in Chat**
 
