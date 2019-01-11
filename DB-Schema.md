@@ -1,0 +1,62 @@
+**User**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| user_name | string |
+| first_name | string |
+| last_name | string |
+| password | string |
+
+**Chat**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| name | string |
+
+**Message**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| user_id | id (foreign) |
+| chat_id | id (foreign) |
+| timestamp | datetime |
+| content | string |
+
+**Reaction**
+
+| Name | Datatype |
+| - | - |
+| message_id | id (primary) (foreign) |
+| user_id | id (primary) (foreign) |
+| reaction | id |
+
+**File Message**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| user_id | id (foreign) |
+| chat_id | id (foreign) |
+| timestamp | datetime |
+| file_type | string |
+
+**Belong**
+
+| Name | Datatype |
+| - | - |
+| chat_id | id (primary) (foreign) |
+| user_id | id (primary) (foreign) |
+| nickname | string |
+| active | boolean |
+| last_read_message_id | id (foreign) |
+| last_read_timestamp | datetime |
+
+**Deleted**
+
+| Name | Datatype |
+| - | - |
+| user_id | id (primary) (foreign) |
+| message_id | id (primary) (foreign) |
