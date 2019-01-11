@@ -28,13 +28,13 @@
 | timestamp | datetime |
 | content | string |
 
-**Reaction**
+**Reaction Message**
 
 | Name | Datatype |
 | - | - |
 | message_id | id (primary) (foreign) |
 | user_id | id (primary) (foreign) |
-| reaction | id |
+| reaction_id | id (point) |
 
 **File Message**
 
@@ -64,3 +64,10 @@
 | - | - |
 | user_id | id (primary) (foreign) |
 | message_id | id (primary) (foreign) |
+
+**Reaction**
+
+| Name | Datatype |
+| - | - |
+| id | id (primary) |
+| name | string |
