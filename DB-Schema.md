@@ -51,7 +51,7 @@
 | - | - |
 | chat_id | id (primary) (foreign) |
 | user_id | id (primary) (foreign) |
-| nickname | string |
+| nickname | string (nullable) |
 | active | boolean |
 | last_read_message_id | id (foreign) |
 | last_read_timestamp | datetime |
