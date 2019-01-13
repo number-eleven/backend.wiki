@@ -28,14 +28,6 @@
 | timestamp | datetime |
 | content | string |
 
-**Reaction Message**
-
-| Name | Datatype |
-| - | - |
-| message_id | id (primary) (foreign) |
-| user_id | id (primary) (foreign) |
-| reaction_id | id (foreign) |
-
 **Reaction**
 
 | Name | Datatype |
@@ -43,6 +35,14 @@
 | id | id (primary) |
 | chat_id | id (foreign) |
 | alias | string |
+
+**Reaction Message**
+
+| Name | Datatype |
+| - | - |
+| message_id | id (primary) (foreign) |
+| user_id | id (primary) (foreign) |
+| reaction_id | id (foreign) |
 
 **File Message**
 
