@@ -41,14 +41,8 @@
 | Name | Datatype |
 | - | - |
 | id | id (primary) |
+| chat_id | id (foreign) |
 | alias | string |
-
-**Reaction in Chat**
-
-| Name | Datatype |
-| - | - |
-| chat_id | id (primary) (foreign) |
-| reaction_id | id (primary) (foreign) |
 
 **File Message**
 
